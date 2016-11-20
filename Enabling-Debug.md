@@ -4,7 +4,7 @@ The debug mode is used by Acquized and other developers of the plugin to find ou
 To enable the debug mode of ProjectRetile start the BungeeCord jar using the `-Dorg.slf4j.simpleLogger.defaultLogLevel=debug
 ` parameters. The example start command would then be:   
 ```bash
-java -Xms512M -Xmx2G -jar BungeeCord -Dorg.slf4j.simpleLogger.defaultLogLevel=debug
+java -Xms512M -Xmx2G -jar BungeeCord.jar -Dorg.slf4j.simpleLogger.defaultLogLevel=debug
 ```
 
 ### Future versions of BungeeCord
