@@ -64,3 +64,57 @@ config.toml
   waitingqueue = [ "queue", "listqueue" ]
 ```
 
+database.toml
+```toml
+#   ____            _           _   ____      _   _ _
+#  |  _ \ _ __ ___ (_) ___  ___| |_|  _ \ ___| |_(_) | ___
+#  | |_) | '__/ _ \| |/ _ \/ __| __| |_) / _ \ __| | |/ _ \
+#  |  __/| | | (_) | |  __/ (__| |_|  _ <  __/ |_| | |  __/
+#  |_|   |_|  \___// |\___|\___|\__|_| \_\___|\__|_|_|\___|
+#                |__/
+
+[Database]
+  # Put in here the database type that should be used
+  # Supported: "SQLite", "MySQL" (case-sensitive)
+  type = "SQLite"
+
+[Database.MySQL]
+  adress = "127.0.0.1"
+  port = 3307
+  username = "root"
+  password = "passw0rd"
+
+[Database.SQLite]
+  directory = "ProjectRetile"
+  file = "database.db"
+```
+
+blacklist.toml
+```toml
+#   ____            _           _   ____      _   _ _
+#  |  _ \ _ __ ___ (_) ___  ___| |_|  _ \ ___| |_(_) | ___
+#  | |_) | '__/ _ \| |/ _ \/ __| __| |_) / _ \ __| | |/ _ \
+#  |  __/| | | (_) | |  __/ (__| |_|  _ <  __/ |_| | |  __/
+#  |_|   |_|  \___// |\___|\___|\__|_| \_\___|\__|_|_|\___|
+#                |__/
+
+blacklist = [
+  "shit",
+  "fuck",
+  "damn",
+  "bitch",
+  "crap",
+  "piss",
+  "dick",
+  "darn",
+  "pussy",
+  "cock",
+  "fag",
+  "faggot",
+  "asshole",
+  "bastard",
+  "slut",
+  "douche"
+]
+```
+
